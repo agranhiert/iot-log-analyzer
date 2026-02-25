@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy>=2.0
+psycopg2-binary
+python-jose[cryptography]
+passlib==1.7.4
+python-multipart
+pydantic
+email-validator
+bcrypt==4.1.3
